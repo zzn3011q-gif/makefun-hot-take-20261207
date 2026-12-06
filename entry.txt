@@ -1,0 +1,1 @@
+AI coding agents won't kill junior devs; they'll kill the senior who reviews by vibe, because the agent ships the boring diff and the receipts.
